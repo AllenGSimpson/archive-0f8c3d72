@@ -70,3 +70,5 @@ For the lead image on articles about ships, aircraft, and ground vehicles, use t
 4. Custom art when no compatible historical or design image exists.
 
 Public-facing captions should identify the subject as it exists in the setting. The asset record, source note, and credit must still identify the real-world image accurately. For example, the preferred lead image for the **Panzer V Ausf. A** article is a real-world photograph of a Panther Ausf. D whose visible configuration is compatible; the wiki caption may identify it in-setting as a Panzer V Ausf. A, while the underlying source record retains the historical Panther Ausf. D identification.
+
+Image captions and alternative text use the in-universe encyclopedia voice. Describe subject, date, location, and genuine geographic or historical uncertainty without mentioning AI generation, fictional subjects, style studies, author approval, or production workflow. Preserve generation provenance, reference sources, limitations, and attribution in editorial asset records; retain required licensing credits. Never create false photographer, archive, or event attributions.
